@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Anshu's Physiotherapy | Premium Care</title>
+    <meta name="description" content="Premium physiotherapist in Thane West. Specializing in Matrix Rhythm Therapy, Spine Rehab, Neuro Rehab, and Orthopedic Care.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        primary: '#b45309', /* amber-700 */
+                        primaryLight: '#d97706', /* amber-600 */
+                        dark: '#18181b', /* zinc-900 */
+                        light: '#fffbeb', /* amber-50 */
+                        paper: '#fef3c7', /* amber-100 */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-dark bg-light selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <header class="fixed w-full bg-dark text-white/90 shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-3xl font-serif font-bold text-paper">
+                        Dr. Anshu <br><span class="text-sm font-sans tracking-[0.2em] text-white/60 uppercase">Physiotherapy</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-10">
+                    <a href="#services" class="hover:text-primaryLight transition text-sm tracking-widest uppercase">Services</a>
+                    <a href="#about" class="hover:text-primaryLight transition text-sm tracking-widest uppercase">Expertise</a>
+                    <a href="#testimonials" class="hover:text-primaryLight transition text-sm tracking-widest uppercase">Testimonials</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a href="tel:07021517550" class="bg-primary text-white border border-primary px-8 py-3 rounded-sm hover:bg-transparent hover:text-primary transition uppercase tracking-widest text-xs font-semibold">
+                        Call Clinic
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center pt-24 bg-dark relative">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-dark/80 mix-blend-multiply z-10"></div>
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=2000" alt="Premium Clinic" class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 text-center">
+            <div class="max-w-3xl mx-auto">
+                <div class="w-16 h-1 bg-primary mx-auto mb-8"></div>
+                <h1 class="text-5xl md:text-7xl font-serif font-bold text-white leading-tight mb-8">
+                    Elevating Physical Wellness <span class="italic text-primaryLight">&</span> Recovery
+                </h1>
+                <p class="text-xl md:text-2xl text-paper/80 mb-10 font-light mix-blend-screen">
+                    Thane's Premier Destination for Matrix Rhythm Therapy, Spine & Neuro Rehab.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="https://wa.me/917021517550" class="bg-primary text-white px-10 py-4.5 rounded-sm hover:bg-primaryLight transition font-semibold tracking-wider uppercase text-sm border-2 border-primary hover:border-primaryLight">
+                        Book Appointment
+                    </a>
+                    <a href="tel:07021517550" class="bg-transparent text-white border-2 border-white px-10 py-4.5 rounded-sm hover:bg-white hover:text-dark transition font-semibold tracking-wider uppercase text-sm">
+                        07021517550
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 bg-primary text-white relative z-30 -mt-10 mx-4 lg:mx-16 shadow-2xl rounded-sm">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-white/20">
+                <div class="px-4">
+                    <h4 class="font-serif text-4xl mb-2">15+</h4>
+                    <p class="text-sm tracking-widest uppercase opacity-80">Years Experience</p>
+                </div>
+                <div class="px-4">
+                    <h4 class="font-serif text-4xl mb-2">100%</h4>
+                    <p class="text-sm tracking-widest uppercase opacity-80">Local Trust</p>
+                </div>
+                <div class="px-4">
+                    <h4 class="font-serif text-4xl mb-2">Top</h4>
+                    <p class="text-sm tracking-widest uppercase opacity-80">Facility</p>
+                </div>
+                <div class="px-4">
+                    <h4 class="font-serif text-4xl mb-2">Fast</h4>
+                    <p class="text-sm tracking-widest uppercase opacity-80">Recovery</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-serif font-bold text-dark mb-4">Our Disciplines</h2>
+                <div class="w-16 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Service Card -->
+                <div class="bg-white p-10 shadow-xl border border-paper/50 transform hover:-translate-y-2 transition duration-500 group">
+                    <div class="rounded-full overflow-hidden w-28 h-28 mx-auto mb-8 border-2 border-primary p-2">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=300" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-4 text-dark">Cervical Spondylosis</h3>
+                    <p class="text-dark/70 text-center font-light leading-relaxed">Tailored manual therapy and postural correction to alleviate neck pain and stiffness.</p>
+                </div>
+                
+                <div class="bg-white p-10 shadow-xl border border-paper/50 transform hover:-translate-y-2 transition duration-500 group border-t-4 border-t-primary">
+                    <div class="rounded-full overflow-hidden w-28 h-28 mx-auto mb-8 border-2 border-primary p-2">
+                        <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&q=80&w=300" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-4 text-dark">Rheumatoid Arthritis</h3>
+                    <p class="text-dark/70 text-center font-light leading-relaxed">Personalized care, hydrotherapy, and joint protection to reduce severe inflammation.</p>
+                </div>
+
+                <div class="bg-white p-10 shadow-xl border border-paper/50 transform hover:-translate-y-2 transition duration-500 group">
+                    <div class="rounded-full overflow-hidden w-28 h-28 mx-auto mb-8 border-2 border-primary p-2">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=300" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-4 text-dark">Knee Care</h3>
+                    <p class="text-dark/70 text-center font-light leading-relaxed">Comprehensive rehab focusing on osteoarthritis, ligament repair, and strengthening.</p>
+                </div>
+
+                <div class="bg-white p-10 shadow-xl border border-paper/50 transform hover:-translate-y-2 transition duration-500 group">
+                    <div class="rounded-full overflow-hidden w-28 h-28 mx-auto mb-8 border-2 border-primary p-2">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=300" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-4 text-dark">Orthopedic Rehab</h3>
+                    <p class="text-dark/70 text-center font-light leading-relaxed">Expert ergonomic guidance and therapeutic exercises for bone & joint functionality.</p>
+                </div>
+
+                <div class="bg-white p-10 shadow-xl border border-paper/50 transform hover:-translate-y-2 transition duration-500 group">
+                    <div class="rounded-full overflow-hidden w-28 h-28 mx-auto mb-8 border-2 border-primary p-2">
+                        <img src="https://images.unsplash.com/photo-1559160581-4471b28d73b1?auto=format&fit=crop&q=80&w=300" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-4 text-dark">Sports Fractures</h3>
+                    <p class="text-dark/70 text-center font-light leading-relaxed">Expedited healing protocols to ensure athletes safely return to peak performance.</p>
+                </div>
+
+                <div class="bg-white p-10 shadow-xl border border-paper/50 transform hover:-translate-y-2 transition duration-500 group">
+                    <div class="rounded-full overflow-hidden w-28 h-28 mx-auto mb-8 border-2 border-primary p-2">
+                        <img src="https://images.unsplash.com/photo-1574406280735-351fc1a7c5e0?auto=format&fit=crop&q=80&w=300" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-center mb-4 text-dark">Tape Stripping</h3>
+                    <p class="text-dark/70 text-center font-light leading-relaxed">Advanced stripping modalities for immediate muscle pain relief and tissue recovery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Business -->
+    <section id="about" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center mb-24">
+                <div class="order-2 lg:order-1">
+                    <div class="grid grid-cols-2 gap-2 relative">
+                        <div class="absolute inset-0 border-8 border-paper transform -translate-x-4 translate-y-4 -z-10"></div>
+                        <img src="1.PNG" alt="Facility" class="w-full h-full object-cover shadow-2xl">
+                        <img src="2.PNG" alt="Treatment Room" class="w-full h-full object-cover shadow-2xl transform translate-y-8">
+                        <img src="3.PNG" alt="Equipment" class="w-full h-full object-cover shadow-2xl">
+                        <img src="4.PNG" alt="Waiting Area" class="w-full h-full object-cover shadow-2xl transform translate-y-8">
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-4xl font-serif font-bold mb-6">Uncompromising <span class="italic text-primary">Standard</span> of Care</h2>
+                    <div class="w-12 h-1 bg-primary mb-8"></div>
+                    <p class="text-lg text-dark/70 leading-relaxed mb-6 font-light">
+                        Step into a dedicated environment built meticulously for your recovery journey. We employ next-generation Matrix Rhythm Therapy alongside traditional robust physiotherapy techniques to offer unmatched results.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-dark text-white p-12 lg:p-20 relative overflow-hidden flex flex-col md:flex-row gap-16 items-center">
+                <div class="absolute right-0 top-0 w-64 h-64 bg-primary/20 rounded-full blur-3xl"></div>
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=400" alt="Dr. Anshu" class="w-64 h-64 rounded-none ring-4 ring-primary object-cover filter contrast-125 z-10">
+                <div class="z-10">
+                    <h3 class="text-4xl font-serif font-bold mb-2">Dr. Anshu Khandekar</h3>
+                    <p class="text-primaryLight text-lg tracking-widest uppercase text-sm mb-6 font-semibold">Lead Physiotherapist</p>
+                    <div class="mb-6 font-mono text-sm opacity-60">
+                        <p>Credentials: BPT, MPT</p>
+                        <p>Registration: XYZ-123456</p>
+                    </div>
+                    <p class="text-white/80 leading-relaxed font-light text-lg">
+                        Renowned across Thane for an uncompromising focus on holistic wellness. Dr. Khandekar specializes in diagnosing complex musculoskeletal conditions and forging powerful, personalized therapeutic pathways that deliver lasting health to every patient.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-32 bg-paper relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-serif font-bold text-center mb-20 text-dark">Patient Stories</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Reviews -->
+                <div class="bg-white p-10 border-l-4 border-primary shadow-lg">
+                    <div class="text-primary text-4xl font-serif leading-none mb-4">"</div>
+                    <p class="text-dark/80 font-light italic mb-8">The Matrix Rhythm Therapy here was a game changer for my spine issue. Pure excellence in care.</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" class="w-12 h-12 rounded-full mr-4 grayscale">
+                        <div>
+                            <h4 class="font-bold font-serif text-lg">Priya S.</h4>
+                            <div class="text-primary text-xs">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- ... -->
+                <div class="bg-white p-10 border-l-4 border-primary shadow-lg mt-0 md:mt-8">
+                    <div class="text-primary text-4xl font-serif leading-none mb-4">"</div>
+                    <p class="text-dark/80 font-light italic mb-8">Dr. Anshu's profound knowledge of Orthopedic Rehab helped me walk completely pain-free again.</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" class="w-12 h-12 rounded-full mr-4 grayscale">
+                        <div>
+                            <h4 class="font-bold font-serif text-lg">Rahul M.</h4>
+                            <div class="text-primary text-xs">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- ... -->
+                <div class="bg-white p-10 border-l-4 border-primary shadow-lg mt-0 lg:mt-16">
+                    <div class="text-primary text-4xl font-serif leading-none mb-4">"</div>
+                    <p class="text-dark/80 font-light italic mb-8">An exceptionally premium experience. The sports fracture rehab got me back on the field remarkably fast.</p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150" class="w-12 h-12 rounded-full mr-4 grayscale">
+                        <div>
+                            <h4 class="font-bold font-serif text-lg">Sneha D.</h4>
+                            <div class="text-primary text-xs">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="py-32 bg-dark text-white text-center border-t-8 border-primary">
+        <h2 class="text-5xl font-serif font-bold mb-6">Invest in Your Recovery</h2>
+        <p class="font-light text-xl text-white/70 mb-12 max-w-2xl mx-auto">Elite physiotherapy requires zero compromises. Book your comprehensive diagnosis and begin your healing journey.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-6">
+            <a href="tel:07021517550" class="bg-primary text-white px-12 py-5 hover:bg-white hover:text-primary transition font-semibold tracking-wider uppercase text-sm">
+                Call 07021517550
+            </a>
+            <a href="https://wa.me/917021517550" class="bg-transparent border border-white text-white px-12 py-5 hover:bg-[#25D366] hover:border-[#25D366] transition font-semibold tracking-wider uppercase text-sm">
+                WhatsApp Connect
+            </a>
+        </div>
+        <p class="text-white/40 mt-8 text-xs tracking-widest uppercase">* Prior appointment mandatory</p>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="bg-light pt-24 pb-12 border-t border-paper border-b-8 border-b-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-24">
+                <div>
+                    <h3 class="text-3xl font-serif font-bold mb-8">Clinic Details</h3>
+                    <div class="space-y-8 font-light text-dark/80">
+                        <p><strong class="font-bold font-serif text-xl block mb-2 text-dark">Address</strong> 2nd Floor, Jagdale Avesa, 204A, Pokharan Rd No. 2, Unnathi Gardens, Gandhi Nagar, Thane West, Thane, Maharashtra 400610</p>
+                        <p><strong class="font-bold font-serif text-xl block mb-2 text-dark">Hours</strong> 9:00 AM - 9:00 PM (Mon-Sat)<br>9:00 AM - 3:00 PM (Sun)</p>
+                        <p><strong class="font-bold font-serif text-xl block mb-2 text-dark">Let's Connect</strong>  
+                            <a href="https://www.facebook.com/dr.anshukhandekar/" class="hover:text-primary mr-4 underline">Facebook</a>
+                            <a href="https://wa.me/917021517550" class="hover:text-primary mr-4 underline">WhatsApp</a>
+                            <a href="#" class="hover:text-primary underline">Instagram</a>
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.173873493202!2d72.9678729749803!3d19.217848348467475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7aebb592a6ff3%3A0x94498ccae91bafd9!2sDr.Anshu&#39;s%20Physiotherapy%20Clinic%20-%20Matrix%20Rhythm%20Therapy%20%7C%20Spine%20Rehab%20%7C%20Neuro%20Rehab!5e0!3m2!1sen!2sin!4v1713337965416!5m2!1sen!2sin" width="100%" height="400" style="border:0;" class="grayscale opacity-90 contrast-125" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="text-center border-t border-paper pt-8 text-sm font-light text-dark/50">
+                &copy; 2026 Dr. Anshu's Physiotherapy. Premium Care Guaranteed.
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
